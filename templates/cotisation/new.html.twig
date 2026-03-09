@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Cotisation{% endblock %}
+
+{% block body %}
+<div class="container m-3">
+    <h1>Create new Cotisation</h1>
+
+    {{ include('cotisation/_form.html.twig') }}
+
+    <a href="{{ path('app_cotisation_index') }}">back to list</a>
+    </div>
+{% endblock %}

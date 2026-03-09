@@ -1,0 +1,100 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Dashboard - Club Sportif{% endblock %}
+
+{% block body %}
+
+<style>
+
+
+
+body{
+      background: #F8F9FF;
+}
+
+.cont {
+    flex: 1;
+    padding: 30px;
+}
+
+
+
+.widgets {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.widget {
+    flex: 1;
+    min-width: 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 12px 5px rgba(0,0,0,0.1);
+}
+
+
+@media (max-width: 768px) {
+  .widgets {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+   
+}
+</style>
+
+
+
+<div class="dashboard-container">
+
+    <main class="cont">
+        <h1 style="margin-bottom:30px;">Bienvenue au Dashboard</h1>
+
+        <div class="widgets">
+
+            <!-- adherent -->
+            <div class="widget">
+                <h3>Adherent</h3>
+                <p style="font-size:24px; font-weight:bold;">
+                    {{ adherentCount }}
+                </p>
+            </div>
+
+            <!-- entrainement -->
+            <div class="widget">
+                <h3>Entrainement</h3>
+                <p style="font-size:24px; font-weight:bold;">
+                    {{ entrainementCount }}
+                </p>
+            </div>
+
+            <!-- cotisation -->
+            <div class="widget">
+                <h3>Cotisation</h3>
+                <p style="font-size:24px; font-weight:bold;">
+                    {{ cotisationCount }}
+                </p>
+            </div>
+
+            <!-- Equipe -->
+            <div class="widget">
+                <h3>Equipes</h3>
+                <p style="font-size:24px; font-weight:bold;">
+                    {{ equipeCount }}
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+</div>
+
+<script>
+function toggleMenu() {
+    document.getElementById('sidebar').classList.toggle('active');
+}
+</script>
+
+{% endblock %}

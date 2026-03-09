@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Adherent{% endblock %}
+
+{% block body %}
+<div class="container m-3">
+    <h1>Create new Adherent</h1>
+
+    {{ include('adherent/_form.html.twig') }}
+
+    <a href="{{ path('app_adherent_index') }}">back to list</a>
+    </div>
+{% endblock %}
